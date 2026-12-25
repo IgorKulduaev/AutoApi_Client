@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AutoApi_Client/1.0.0": {
+        "runtime": {
+          "AutoApi_Client.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AutoApi_Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
